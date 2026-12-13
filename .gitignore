@@ -1,0 +1,32 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Editors and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+*~
+
+# Per-machine camera settings and diagnostic captures
+/config/wrist_profile.json
+/config/wrist_color.json
+/config/wrist_gripper_mask.json
+/config/wrist_circle_profiles.json
+/config/kinematic_correction.json
+/output/
+
+# Ship only the two saved demonstration inputs. Ignore runs, backups and staging files.
+/data/*
+!/data/teach_replay/
+/data/teach_replay/*
+!/data/teach_replay/poses.json
+!/data/teach_replay/feeding_roi.json
